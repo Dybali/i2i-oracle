@@ -1,0 +1,4 @@
+com\i2i\oracle\RdbmsOracleApplication.class
+com\i2i\oracle\service\BookService.class
+com\i2i\oracle\controller\BookController.class
+com\i2i\oracle\dto\BookDto.class
